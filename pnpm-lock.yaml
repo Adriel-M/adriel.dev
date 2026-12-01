@@ -236,8 +236,8 @@ importers:
         specifier: 1.7.0
         version: 1.7.0(react@19.3.0)
       v86:
-        specifier: 0.5.470
-        version: 0.5.470
+        specifier: 0.5.494
+        version: 0.5.494
     devDependencies:
       '@astrojs/check':
         specifier: 0.9.10
@@ -5621,8 +5621,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  v86@0.5.470:
-    resolution: {integrity: sha512-xDQa41SQ0NepVVni1BjZXS/4mf/4G8p4B7etweWGc0NGxYEcyXrBRpRHnMTrSn8UJCRLWLug6R3YNQWVsZDFYQ==}
+  v86@0.5.494:
+    resolution: {integrity: sha512-ADC7I/RMC7u/FSgYv8d68I3DkL2+drxalZsjMXKqJ/XIbM62KvHvk4mFAjavloQSH0svkFY72EUzg5RM34BQug==}
 
   valid-filename@4.0.0:
     resolution: {integrity: sha512-VEYTpTVPMgO799f2wI7zWf0x2C54bPX6NAfbZ2Z8kZn76p+3rEYCTYVYzMUcVSMvakxMQTriBf24s3+WeXJtEg==}
@@ -11743,7 +11743,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  v86@0.5.470: {}
+  v86@0.5.494: {}
 
   valid-filename@4.0.0:
     dependencies:
